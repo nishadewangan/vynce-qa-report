@@ -59,3 +59,7 @@ Complete QA testing report for a social web application including functional, UI
 
 ### Go / No-Go Recommendation:
 > ⛔ **NO-GO** — The application has 3 critical security vulnerabilities that must be fixed before production release.
+
+## Bug Tracker
+[View Complete Bug Tracker](https://docs.google.com/spreadsheets/d/1pKMZrGvFW5HmIOpy5-9l2Zwbvo864z8rePEt0FF6lEA/edit?usp=sharing)
+
