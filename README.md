@@ -63,3 +63,5 @@ Complete QA testing report for a social web application including functional, UI
 ## Bug Tracker
 [View Complete Bug Tracker](https://docs.google.com/spreadsheets/d/1pKMZrGvFW5HmIOpy5-9l2Zwbvo864z8rePEt0FF6lEA/edit?usp=sharing)
 
+## Test Cases
+[View Complete Test Execution Log](https://docs.google.com/spreadsheets/d/1CO2YpcKxd2d20ZMTvQJtxkmvWoFS0w93IludUxn1tnM/edit?gid=0#gid=0)
